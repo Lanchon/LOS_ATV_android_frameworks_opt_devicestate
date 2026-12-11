@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Device state policy for external display only. -->
+    <string name="config_deviceSpecificDeviceStatePolicyProvider" translatable="false">org.lineageos.devicestate.externaldisplayonly.ExternalDisplayOnlyDeviceStatePolicyProvider</string>
+
+    <!-- The external display only policy requires desktop mode support.
+         (Note that support is already enabled by a Lineage overlay.) -->
+    <bool name="config_isDesktopModeSupported">true</bool>
+
+    <!-- Keep the external display in the default display group, allowing
+         the physical power key to wake the external display. This setting
+         marks the built-in display as desktop-capable, which classifies
+         the external display as "extended" rather than "projected".
+         Projected displays get their own "secondary_mode" display group,
+         and the physical power key can only wake the default group. -->
+    <bool name="config_canInternalDisplayHostDesktops">true</bool>
+</resources>

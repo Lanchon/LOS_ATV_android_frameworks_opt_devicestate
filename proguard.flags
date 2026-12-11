@@ -1,0 +1,4 @@
+# Instantiated by name from "config_deviceSpecificDeviceStatePolicyProvider".
+-keep class org.lineageos.devicestate.externaldisplayonly.ExternalDisplayOnlyDeviceStatePolicyProvider {
+    public <init>();
+}
